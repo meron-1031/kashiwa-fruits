@@ -149,7 +149,7 @@ h4{
 
 /* マウスを合わせたとき */
 .footer-button:hover {
-    background: #1d503a;
+    background: #A94B32;
 }
 
 /* 下の説明文 */
@@ -243,7 +243,7 @@ h4{
 }
 
 .sns-links a:hover {
-  color: #209A66;
+  color: #E97852;
   text-decoration: underline;
 }
 
